@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #F4ACB7;
+}
+.heading{
+    padding: 25px;
+}
+.heading h3{
+    text-align: center;
+}
+.hero{
+    padding: 50px;
+    background-color: #F5F5F5;
+}
+.hero h4{
+    text-align: center;
+}
+.motiv-cards-container{
+    padding: 20px;
+}
+.motiv-cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+}
+.cards{
+    border-radius: 10px;
+    box-shadow: 10px 10px 1px #fbc3cc ;
+    border: 1px solid black;
+    padding: 20px;
+    background-color: #F5F5F5;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+}
+.cards p{
+    text-align: center;
+}
+.input-tasks{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    margin: 20px;
+}
+.task-input{
+    margin: 20px;
+    display: flex;
+    gap: 20px;
+}
+.task-input input{
+    padding: 2px;
+    border: 1px solid #F5F5F5;
+}
+.task-input input:focus{
+    border:1px solid #fbc3cc;
+    outline: none;
+    padding: 2px;
+}
+input{
+    background-color: #fbc3cc;
+    padding: 2px;
+}
+select{
+    background-color: #fbc3cc;
+}
+select.decorated option:hover, select.decorated option:checked {
+  box-shadow: 0 0 10px 100px #F4ACB7 inset;
+}
+input[type='radio']:checked{
+    background-color: #fbc3cc;
+}
+footer{
+    padding: 5px;
+    text-align: center;
+    background-color: #F5F5F5;
+    margin-bottom: 0;
+}
